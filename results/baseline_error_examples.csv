@@ -1,0 +1,16 @@
+wav_path,ref,pred,clip_cer,S,D,I,age,gender
+data/cache_16k/wavs/common_voice_tr_24666972.wav,sorun çözmek yerine sorun yaratıyorum,sorun çözmek yerine sorun yaratıyorum,0.0,0,0,0,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_30610867.wav,eski bir dosta güler gibi güldü,eski bir dosta güler gibi güldü,0.0,0,0,0,twenties,male_masculine
+data/cache_16k/wavs/common_voice_tr_28972372.wav,adam adamdan korkmaz utanır,adam adamdan korkmaz utanır,0.0,0,0,0,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_30155504.wav,daha önce hiç duymamıştım,daha önce hiç duymamıştım,0.0,0,0,0,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_17586440.wav,pek çok kişi buna katılmıyor,pek çok kişi buna katılmıyor,0.0,0,0,0,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_41604681.wav,bu gemilerin büyük kırmızı gözleri vardı,bo gemi yerin büyük kırmazın gözlere vardı,0.15,4,0,2,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_28809902.wav,oraya tozların içine boylu boyuna uzandı,oraya pozlanı içine moylu boyunum uzandı,0.15,4,1,1,thirties,female_feminine
+data/cache_16k/wavs/common_voice_tr_28652381.wav,gözlerimi yumarak ilerliyor ve ıslak havayı içime çekiyordum,gözlerim yumarakiler yor l sla kavayı içime çekiyordum,0.15,3,6,0,fourties,female_feminine
+data/cache_16k/wavs/common_voice_tr_42617109.wav,bu nedenle okulda da pek sevilmemektedir,bu nedenne okulda da pekseverinemektedir,0.15,4,1,1,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_36796653.wav,hüseyin eskiden beri kolladığı sarı mehmeti yalnız yakalamak fırsatını bulmuştur,mülseyin ezkiden beri kolludığı sırmehmedi yamuz yakalamak fırsatına bulmuştur,0.15,8,3,1,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_18054859.wav,sc hükümeti üç günlük yas ilan etti,seyceğen çimezi hüç günlük yase ilanettim,0.4,6,1,7,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_20763771.wav,bu yıl söz konusu rakam ikiye katlanacak,bu yıl saçlın sırakın ike katıncık,0.4,10,6,0,unknown,unknown
+data/cache_16k/wavs/common_voice_tr_37322348.wav,yalnız şunu da ilave etti,yamussunda inav etti,0.4,5,5,0,twenties,male_masculine
+data/cache_16k/wavs/common_voice_tr_17419244.wav,bu belge niçin çok önemli,bu balle ni için çok onan mı,0.4,7,0,3,thirties,male_masculine
+data/cache_16k/wavs/common_voice_tr_39840292.wav,filmin üçüncü hikâyesidir,demin içinci kâisidir,0.4,6,4,0,unknown,unknown

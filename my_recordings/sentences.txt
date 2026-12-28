@@ -1,0 +1,25 @@
+# Standart Türkçe Test Cümleleri (01–20, sırayla)
+# Her iki konuşmacı da aynı cümleleri 01'den başlayarak sırayla okuyabilir:
+#   my_recordings/k1_quiet/01..20   ve   my_recordings/k1_noisy/01..20
+#   my_recordings/k2_quiet/01..20   ve   my_recordings/k2_noisy/01..20
+
+01 | Sinyaller ve sistemler dersinde ses işleme çalışıyoruz
+02 | Karadeniz kıyısında rüzgâr bugün çok sert esiyor
+03 | Sabah erken kalkıp pencereyi açtım ve dışarı baktım
+04 | Öğrenciler laboratuvarda yeni bir algoritma geliştiriyor
+05 | Küçük çocuk bahçedeki kırmızı topu hızla yakaladı
+06 | Dağların zirvesinde beyaz kar bulutlara karışıyordu
+07 | Eski kütüphanede sararmış kâğıtlar ve resmî belgeler buldum
+08 | Şehir merkezinde trafik akşam saatlerinde oldukça yoğunlaşıyor
+09 | Bilgisayar mühendisliği projesi için temiz ses kayıtları alıyoruz
+10 | Fırtına dinince gökyüzünde parlak yıldızlar görünmeye başladı
+11 | Pazardan taze şeftali üzüm ve birkaç kilo elma aldım
+12 | Sükûnet içinde çalışan ekip zorlu görevi zamanında bitirdi
+13 | Tren istasyonunda bekleyen yolcular yağmurdan korunmaya çalışıyordu
+14 | Mikrofon gürültülü ortamlarda arka plan seslerini de toplar
+15 | Geçen hafta okuduğum roman beni derinden etkiledi
+16 | Çay bardağı masanın kenarında dururken neredeyse devrilecekti
+17 | Doktor hastaya düzenli uyku ve dengeli beslenme önerdi
+18 | Uzun yolculuğun ardından küçük bir sahil kasabasına ulaştık
+19 | Farklı frekans bileşenleri mel ölçeğinde üçgen filtrelerle toplanır
+20 | Proje raporunu tamamladıktan sonra tüm sonuçları sınıfta sunacağız

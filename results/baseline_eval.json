@@ -1,0 +1,223 @@
+{
+  "checkpoint": "checkpoints/baseline/best.pt",
+  "best_epoch": 28,
+  "config": {
+    "run_name": "baseline",
+    "epochs": 30,
+    "batch_size": 64,
+    "lr": 0.0015,
+    "workers": 10,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_fft": 512,
+    "n_mels": 80,
+    "preemph": 0.97,
+    "lstm_hidden": 256,
+    "lstm_layers": 2,
+    "dropout": 0.2
+  },
+  "test_clips": 11842,
+  "test_hours": 14.48,
+  "test_cer": 0.23947,
+  "test_wer": 0.75145,
+  "exact_match_rate": 0.07828,
+  "snr_curve": [
+    {
+      "snr_db": null,
+      "snr_label": "Temiz (∞ dB)",
+      "cer": 0.23947,
+      "wer": 0.75145
+    },
+    {
+      "snr_db": 20.0,
+      "snr_label": "20 dB",
+      "cer": 0.40275,
+      "wer": 0.90008
+    },
+    {
+      "snr_db": 10.0,
+      "snr_label": "10 dB",
+      "cer": 0.77295,
+      "wer": 0.98661
+    },
+    {
+      "snr_db": 5.0,
+      "snr_label": "5 dB",
+      "cer": 0.96433,
+      "wer": 0.99888
+    },
+    {
+      "snr_db": 0.0,
+      "snr_label": "0 dB",
+      "cer": 0.99836,
+      "wer": 1.0
+    }
+  ],
+  "error_breakdown": {
+    "total_ref_chars": 462612,
+    "substitutions": 64945,
+    "deletions": 34649,
+    "insertions": 11193,
+    "space_deletions": 7311,
+    "space_insertions": 2944,
+    "phoneme_pairs": [
+      {
+        "pair": "e ↔ i",
+        "a_to_b": 1568,
+        "b_to_a": 1688,
+        "total": 3256
+      },
+      {
+        "pair": "a ↔ e",
+        "a_to_b": 1102,
+        "b_to_a": 2082,
+        "total": 3184
+      },
+      {
+        "pair": "m ↔ n",
+        "a_to_b": 1019,
+        "b_to_a": 1067,
+        "total": 2086
+      },
+      {
+        "pair": "l ↔ r",
+        "a_to_b": 859,
+        "b_to_a": 601,
+        "total": 1460
+      },
+      {
+        "pair": "ı ↔ i",
+        "a_to_b": 493,
+        "b_to_a": 753,
+        "total": 1246
+      },
+      {
+        "pair": "a ↔ o",
+        "a_to_b": 447,
+        "b_to_a": 611,
+        "total": 1058
+      },
+      {
+        "pair": "t ↔ d",
+        "a_to_b": 328,
+        "b_to_a": 548,
+        "total": 876
+      },
+      {
+        "pair": "u ↔ ü",
+        "a_to_b": 168,
+        "b_to_a": 295,
+        "total": 463
+      },
+      {
+        "pair": "s ↔ ş",
+        "a_to_b": 136,
+        "b_to_a": 292,
+        "total": 428
+      },
+      {
+        "pair": "k ↔ g",
+        "a_to_b": 142,
+        "b_to_a": 197,
+        "total": 339
+      },
+      {
+        "pair": "ğ ↔ y",
+        "a_to_b": 207,
+        "b_to_a": 112,
+        "total": 319
+      },
+      {
+        "pair": "p ↔ b",
+        "a_to_b": 125,
+        "b_to_a": 95,
+        "total": 220
+      },
+      {
+        "pair": "c ↔ ç",
+        "a_to_b": 106,
+        "b_to_a": 76,
+        "total": 182
+      },
+      {
+        "pair": "o ↔ ö",
+        "a_to_b": 74,
+        "b_to_a": 96,
+        "total": 170
+      },
+      {
+        "pair": "f ↔ v",
+        "a_to_b": 12,
+        "b_to_a": 38,
+        "total": 50
+      }
+    ],
+    "top_undirected_subs": [
+      {
+        "pair": "e ↔ i",
+        "count": 3256
+      },
+      {
+        "pair": "a ↔ e",
+        "count": 3184
+      },
+      {
+        "pair": "a ↔ ı",
+        "count": 2154
+      },
+      {
+        "pair": "m ↔ n",
+        "count": 2086
+      },
+      {
+        "pair": "l ↔ n",
+        "count": 1794
+      },
+      {
+        "pair": "l ↔ r",
+        "count": 1460
+      },
+      {
+        "pair": "d ↔ l",
+        "count": 1453
+      },
+      {
+        "pair": "i ↔ ü",
+        "count": 1281
+      },
+      {
+        "pair": "i ↔ ı",
+        "count": 1246
+      },
+      {
+        "pair": "a ↔ o",
+        "count": 1058
+      },
+      {
+        "pair": "k ↔ t",
+        "count": 999
+      },
+      {
+        "pair": "n ↔ r",
+        "count": 957
+      },
+      {
+        "pair": "o ↔ u",
+        "count": 886
+      },
+      {
+        "pair": "d ↔ t",
+        "count": 876
+      },
+      {
+        "pair": "u ↔ ı",
+        "count": 858
+      }
+    ]
+  },
+  "awgn_sample_clip": {
+    "wav_path": "data/cache_16k/wavs/common_voice_tr_32831462.wav",
+    "ref": "ne yapsak ki diye söyleniyordu",
+    "clean_pred": "ne yapsak ki diye söyleniyordu"
+  }
+}

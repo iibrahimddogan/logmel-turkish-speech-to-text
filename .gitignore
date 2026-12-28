@@ -1,0 +1,15 @@
+# Veri seti ve 16 kHz önbellek (~14 GB)
+data/
+
+# Python sanal ortamı ve önbellekler
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Editör / Obsidian ayarları
+.obsidian/
+
+# Tekrarlı ham ZIP arşivleri ve eski taslak PDF
+my_recordings/_archives/
+Rapor_Ibrahim_Dogan_443576.docx.pdf

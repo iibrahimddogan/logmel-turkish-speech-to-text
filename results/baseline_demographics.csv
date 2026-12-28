@@ -1,0 +1,12 @@
+group_type,group,clips,share_pct,hours,cer,wer
+gender,male_masculine,3240,27.36,3.65,0.23507,0.74161
+gender,female_feminine,740,6.25,0.95,0.24329,0.7676
+gender,unknown,7862,66.39,9.89,0.24076,0.75372
+age,teens,363,3.07,0.4,0.28321,0.81622
+age,twenties,2307,19.48,2.69,0.24391,0.75784
+age,thirties,1326,11.2,1.64,0.22756,0.74228
+age,fourties,460,3.88,0.6,0.23383,0.76906
+age,fifties,209,1.76,0.3,0.16245,0.62614
+age,sixties,60,0.51,0.1,0.18233,0.70026
+age,eighties,4,0.03,0.0,0.6,1.11111
+age,unknown,7113,60.07,8.74,0.24148,0.75083
