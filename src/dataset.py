@@ -9,16 +9,11 @@ from src.text_utils import encode_text
 
 
 class TurkishASRDataset(Dataset):
-    """
-    Önbellekteki 16 kHz mono sesleri okur, bizim sıfırdan ManualLogMelExtractor ile
-    Log-Mel spektrogramı çıkarır ve klip bazlı Z-score normalizasyonu uygular.
-    """
-
     def __init__(self, csv_path: str, extractor: ManualLogMelExtractor):
         df = pd.read_csv(csv_path)
         self.extractor = extractor
 
-        # CTC şartını baştan garantiye al: CNN sonrası adım sayısı > karakter sayısı + 2
+        # CTC uzunluk filtresi
         keep_rows: list[tuple[str, str]] = []
         for wav_path, text, duration in zip(
             df["wav_path"].astype(str),
@@ -40,9 +35,10 @@ class TurkishASRDataset(Dataset):
         data, _ = sf.read(wav_path, dtype="float32")
         wav = torch.from_numpy(data)
 
+        # Log-Mel + Z-score
         with torch.no_grad():
-            spec = self.extractor(wav)         # (n_mels, T)
-            spec = normalize_log_mel(spec)     # Padding'den önce Z-score normalizasyonu
+            spec = self.extractor(wav)
+            spec = normalize_log_mel(spec)
 
         target = torch.tensor(encode_text(text), dtype=torch.long)
         return spec, target, text
@@ -51,12 +47,7 @@ class TurkishASRDataset(Dataset):
 def collate_batch(
     batch: list[tuple[torch.Tensor, torch.Tensor, str]],
 ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor, list[str]]:
-    """
-    Farklı uzunluktaki klipleri tek bir GPU tensöründe toplar:
-      - En uzun klibe göre sağdan 0.0 ile doldurur (pad).
-      - Gerçek uzunlukları (spec_lengths) ayrı vektörde saklar ki BiLSTM ve CTC bilsin.
-      - Hedef metin indekslerini CTCLoss'un beklediği gibi uç uca 1D ekler.
-    """
+    # Batch padding (sağdan 0.0)
     n_mels = batch[0][0].shape[0]
     spec_lengths = torch.tensor([item[0].shape[1] for item in batch], dtype=torch.long)
     max_t = int(spec_lengths.max().item())
